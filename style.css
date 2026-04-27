@@ -1,0 +1,75 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    margin:0;
+    padding:20px;
+}
+
+/* heading */
+h1{
+    background:#333;
+    color:white;
+    padding:15px;
+}
+/* navigation */
+div{
+    margin-bottom:15px;
+}
+
+a{
+    text-decoration:none;
+    margin:10px;
+    color:#333;
+}
+
+a:hover{
+    color:blue;
+}
+
+/* form */
+form{
+    background:white;
+    padding:15px;
+    width:260px;
+    border-radius:5px;
+}
+
+/* input fields */
+input{
+    width:100%;
+    padding:6px;
+    margin-top:5px;
+}
+
+/* button */
+button{
+    margin-top:10px;
+    padding:8px;
+    width:100%;
+    background:#333;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#555;
+}
+
+/* table */
+table{
+    background:white;
+    border-collapse:collapse;
+    width:80%;
+}
+
+th,td{
+    padding:8px;
+    text-align:center;
+}
+
+/* message */
+#msg{
+    margin:10px 0;
+    font-weight:bold;
+}

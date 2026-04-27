@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Found Item</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<h2>Report Found Item</h2>
+
+<p id="msg"></p>
+
+<form onsubmit="saveFound(event)">
+
+Name:<br>
+<input type="text" id="name2"><br><br>
+
+Item:<br>
+<input type="text" id="item2"><br><br>
+
+Place:<br>
+<input type="text" id="place2"><br><br>
+
+Contact:<br>
+<input type="text" id="contact2" maxlength="10" oninput="this.value=this.value.replace(/[^0-9]/g,'')"><br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
