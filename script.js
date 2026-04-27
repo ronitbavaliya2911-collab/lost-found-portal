@@ -60,7 +60,7 @@ m.style.color = "red"
 m.innerText = "please fill all fields"
 return
 }
-}
+
 
 let data = JSON.parse(localStorage.getItem("data")) || []
 
@@ -78,7 +78,7 @@ let m = document.getElementById("msg")
 m.style.color = "green"
 m.innerText = "data saved"
 
-
+}
 function showData(){
 
 let data = JSON.parse(localStorage.getItem("data")) || []
